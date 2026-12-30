@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact North Star Bakery or request a custom order.">
+  <title>Contact and Custom Orders | North Star Bakery</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/validation.js" defer></script>
+</head>
+<body>
+  <header>
+    <img src="images/bakery-logo_c.png" alt="North Star Bakery logo: a brown loaf of bread with a wheat stalk inside" width="200">
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Our Breads and Pastries</a></li>
+        <li><a href="about.html">About Our Bakery</a></li>
+        <li><a href="contact.html" aria-current="page">Contact and Custom Orders</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Contact and Custom Orders</h1>
+
+    <div class="card-grid">
+    <section class="card">
+      <h2>Visit or Call</h2>
+      <address>
+        North Star Bakery<br>
+        123 Main Street<br>
+        Phone: <a href="tel:+15555550123">(555) 555-0123</a><br>
+        Email: <a href="mailto:hello@northstarbakery.com">hello@northstarbakery.com</a>
+      </address>
+      <p>Open Tuesday to Sunday, 7 a.m. to 3 p.m. Closed Mondays.</p>
+    </section>
+
+    <section class="card card-wide">
+      <h2>Custom Order Request</h2>
+      <p>Fields marked with * are required. Please order at least 48 hours ahead.</p>
+      <div id="form-success" class="form-success" role="status" tabindex="-1" hidden></div>
+      <form action="#" method="post" id="order-form">
+        <fieldset>
+          <legend>Your Contact Information</legend>
+          <p>
+            <label for="name">Full name *</label>
+            <input type="text" id="name" name="name" autocomplete="name" required aria-describedby="name-error">
+            <span class="error-message" id="name-error"></span>
+          </p>
+          <p>
+            <label for="email">Email address *</label>
+            <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-error">
+            <span class="error-message" id="email-error"></span>
+          </p>
+          <p>
+            <label for="phone">Phone number (format: 555-555-0123)</label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" placeholder="555-555-0123" aria-describedby="phone-error">
+            <span class="error-message" id="phone-error"></span>
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Order Details</legend>
+          <p>
+            <label for="item">What would you like? *</label>
+            <select id="item" name="item" required aria-describedby="item-error">
+              <option value="">Choose an item</option>
+              <option value="cake">Custom cake</option>
+              <option value="bread">Bread for an event</option>
+              <option value="cookies">Cookie or pastry tray</option>
+            </select>
+            <span class="error-message" id="item-error"></span>
+          </p>
+          <p>
+            <label for="quantity">Quantity (1 to 50) *</label>
+            <input type="number" id="quantity" name="quantity" min="1" max="50" required aria-describedby="quantity-error">
+            <span class="error-message" id="quantity-error"></span>
+          </p>
+          <p>
+            <label for="pickup">Pickup date (at least 2 days ahead; closed Mondays) *</label>
+            <input type="date" id="pickup" name="pickup" required aria-describedby="pickup-error">
+            <span class="error-message" id="pickup-error"></span>
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Preferred Contact Method</legend>
+          <p>
+            <input type="radio" id="contact-email" name="contact-method" value="email" checked>
+            <label for="contact-email">Email</label>
+          </p>
+          <p>
+            <input type="radio" id="contact-phone" name="contact-method" value="phone">
+            <label for="contact-phone">Phone</label>
+          </p>
+        </fieldset>
+
+        <p>
+          <label for="notes">Special requests or allergies</label>
+          <textarea id="notes" name="notes" rows="6" maxlength="500"></textarea>
+          <span class="order-note" id="order-note" hidden></span>
+        </p>
+
+        <button type="submit">Send Order Request</button>
+      </form>
+    </section>
+    </div>
+  </main>
+
+  <footer>
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Breads and Pastries</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <p>North Star Bakery &middot; Open Tuesday to Sunday, 7 a.m. to 3 p.m.</p>
+    <p>&copy; 2026 North Star Bakery</p>
+  </footer>
+</body>
+</html>

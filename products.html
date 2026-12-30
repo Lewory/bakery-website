@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse North Star Bakery's artisan breads, cookies, and pastries.">
+  <title>Breads and Pastries | North Star Bakery</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/order.js" defer></script>
+</head>
+<body>
+  <header>
+    <img src="images/bakery-logo_c.png" alt="North Star Bakery logo: a brown loaf of bread with a wheat stalk inside" width="200">
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html" aria-current="page">Our Breads and Pastries</a></li>
+        <li><a href="about.html">About Our Bakery</a></li>
+        <li><a href="contact.html">Contact and Custom Orders</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Our Breads and Pastries</h1>
+    <p>Everything on this page is baked in our own kitchen. Selection changes daily, so call ahead if you need a specific item.</p>
+
+    <div class="card-grid">
+    <section class="card">
+      <h2>Signature Bread</h2>
+      <figure>
+        <img src="images/bakery-signature-loaf_c.png" alt="Round, dark-crusted sourdough loaf dusted with flour, resting in a white and tan checkered towel">
+        <figcaption>Our signature North Star sourdough, fermented for 24 hours and baked on a stone hearth.</figcaption>
+      </figure>
+    </section>
+
+    <section class="card">
+      <h2>Artisan Breads</h2>
+      <img src="images/bakery-bread_c.png" alt="Rustic loaves in a bakery display case, including a seeded whole-grain loaf and flour-dusted white breads">
+      <ul>
+        <li>North Star Sourdough &ndash; $8</li>
+        <li>Seeded Whole Grain &ndash; $9</li>
+        <li>Country White &ndash; $7</li>
+        <li>Rye and Caraway &ndash; $8</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Cookies and Pastries</h2>
+      <ul>
+        <li>Chocolate Chip Cookie &ndash; $3</li>
+        <li>Frosted Sugar Cookie &ndash; $3</li>
+        <li>Cinnamon Swirl &ndash; $4</li>
+        <li>Butter Croissant &ndash; $4</li>
+      </ul>
+    </section>
+    </div>
+
+    <section id="order-builder" aria-labelledby="order-builder-heading">
+      <h2 id="order-builder-heading">Plan Your Order</h2>
+      <p>Choose the items you want and we will keep your list on this device until you are ready to request your order.</p>
+      <div class="filter-buttons" role="group" aria-label="Filter the menu by category">
+        <button type="button" class="filter-btn" data-category="all" aria-pressed="true">All Items</button>
+        <button type="button" class="filter-btn" data-category="bread" aria-pressed="false">Breads</button>
+        <button type="button" class="filter-btn" data-category="pastry" aria-pressed="false">Cookies and Pastries</button>
+      </div>
+      <div class="order-layout">
+        <ul id="menu-list" class="menu-list" aria-label="Menu items"></ul>
+        <aside class="order-summary" aria-labelledby="order-heading">
+          <h3 id="order-heading">Your Order List</h3>
+          <p id="order-status" class="order-status" role="status" aria-live="polite"></p>
+          <ul id="order-list" class="order-list"></ul>
+          <p class="order-total">Estimated total: <strong id="order-total">$0.00</strong></p>
+          <div class="order-actions">
+            <button type="button" id="clear-order" class="secondary-btn">Clear List</button>
+            <a href="contact.html" id="request-order" class="button-link">Request This Order</a>
+          </div>
+        </aside>
+      </div>
+      <noscript>
+        <p>Turn on JavaScript to build an order list, or <a href="contact.html">request a custom order</a> directly.</p>
+      </noscript>
+    </section>
+
+    <section>
+      <h2>Custom Cakes and Large Orders</h2>
+      <p>Planning a party or office event? <a href="contact.html">Request a custom order</a> at least 48 hours ahead.</p>
+    </section>
+  </main>
+
+  <footer>
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Breads and Pastries</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <p>North Star Bakery &middot; Open Tuesday to Sunday, 7 a.m. to 3 p.m.</p>
+    <p>&copy; 2026 North Star Bakery</p>
+  </footer>
+</body>
+</html>
