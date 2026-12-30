@@ -1,0 +1,474 @@
+/* ==========================================================
+   North Star Bakery - Main Stylesheet
+   Mobile-first: base styles are for phones; the media query
+   at the bottom adjusts the layout for wider screens.
+
+   Color palette (taken from the North Star Bakery logo):
+     Cocoa brown  #684639  - headings, links, buttons, header
+     Wheat tan    #C4A084  - borders and accents (never text on cream)
+     Cream        #FBF6EF  - page background
+     Charcoal     #2B2622  - body text
+
+   Fonts:
+     Georgia (serif)     - headings
+     Arial (sans-serif)  - body text, navigation, forms
+   ========================================================== */
+
+/* ---------- Base ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #FBF6EF;
+  color: #2B2622;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+h1,
+h2,
+h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #684639;
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: 2rem;
+  margin: 0 0 1rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+  margin: 0 0 0.75rem;
+}
+
+a {
+  color: #684639;
+  font-weight: bold;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+a:focus,
+button:focus,
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 3px solid #684639;
+  outline-offset: 2px;
+}
+
+/* ---------- Header and navigation ---------- */
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem;
+  background-color: #FFFFFF;
+  border-bottom: 4px solid #C4A084;
+  text-align: center;
+}
+
+header img {
+  width: 140px;
+}
+
+header p {
+  margin: 0;
+  font-style: italic;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav a {
+  display: block;
+  padding: 0.5rem 0.75rem;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+nav a:hover {
+  background-color: #FBF6EF;
+  text-decoration: underline;
+}
+
+nav a[aria-current="page"] {
+  background-color: #684639;
+  color: #FBF6EF;
+}
+
+/* ---------- Main content ---------- */
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+}
+
+section {
+  margin-bottom: 2rem;
+}
+
+.card-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.card {
+  flex: 1;
+  margin-bottom: 0;
+  padding: 1.25rem;
+  background-color: #FFFFFF;
+  border: 1px solid #C4A084;
+  border-radius: 8px;
+}
+
+.card-wide {
+  flex: 2;
+}
+
+figure {
+  margin: 0;
+}
+
+figcaption {
+  margin-top: 0.5rem;
+  font-style: italic;
+}
+
+audio {
+  width: 100%;
+}
+
+address {
+  font-style: normal;
+}
+
+/* ---------- Form ---------- */
+fieldset {
+  margin: 0 0 1.25rem;
+  padding: 1rem;
+  border: 1px solid #C4A084;
+  border-radius: 8px;
+}
+
+legend {
+  padding: 0 0.5rem;
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: bold;
+  color: #684639;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-weight: bold;
+}
+
+input[type="radio"] + label {
+  display: inline;
+  font-weight: normal;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+  width: 100%;
+  padding: 0.6rem;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  border: 1px solid #2B2622;
+  border-radius: 4px;
+  background-color: #FFFFFF;
+}
+
+button {
+  padding: 0.75rem 1.5rem;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #FBF6EF;
+  background-color: #684639;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #2B2622;
+}
+
+/* ---------- Order list builder (products.html) ---------- */
+.filter-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.filter-btn,
+.secondary-btn {
+  color: #684639;
+  background-color: #FFFFFF;
+  border: 2px solid #684639;
+}
+
+.filter-btn:hover,
+.secondary-btn:hover {
+  color: #FBF6EF;
+  background-color: #684639;
+}
+
+.filter-btn[aria-pressed="true"] {
+  color: #FBF6EF;
+  background-color: #684639;
+}
+
+.secondary-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.order-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.menu-list,
+.order-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.menu-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.menu-item {
+  display: flex;
+  flex: 1 1 220px;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  background-color: #FFFFFF;
+  border: 1px solid #C4A084;
+  border-radius: 8px;
+}
+
+.menu-item-name {
+  flex: 1;
+  font-weight: bold;
+}
+
+.add-btn {
+  padding: 0.4rem 0.9rem;
+}
+
+.order-summary {
+  padding: 1.25rem;
+  background-color: #FFFFFF;
+  border: 2px solid #684639;
+  border-radius: 8px;
+}
+
+.order-summary h3 {
+  margin-top: 0;
+  font-size: 1.25rem;
+}
+
+.order-status {
+  min-height: 1.6em;
+  margin: 0 0 0.5rem;
+  font-style: italic;
+}
+
+.order-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #C4A084;
+}
+
+.order-item-name {
+  flex: 1 1 60%;
+}
+
+.order-item-controls {
+  display: flex;
+  gap: 0.25rem;
+  width: 100%;
+}
+
+.qty-btn {
+  padding: 0.25rem 0.6rem;
+  font-size: 0.9rem;
+  color: #684639;
+  background-color: #FBF6EF;
+  border: 1px solid #684639;
+}
+
+.qty-btn:hover {
+  color: #FBF6EF;
+  background-color: #684639;
+}
+
+.order-empty {
+  padding: 0.5rem 0;
+}
+
+.order-total {
+  font-size: 1.15rem;
+}
+
+.order-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.button-link {
+  display: inline-block;
+  padding: 0.75rem 1.25rem;
+  color: #FBF6EF;
+  background-color: #684639;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+.button-link:hover {
+  background-color: #2B2622;
+}
+
+.button-link[hidden] {
+  display: none;
+}
+
+/* ---------- Form validation feedback (contact.html) ---------- */
+/* Dark red is used only for error feedback, so problems stand out. */
+.error-message {
+  display: block;
+  min-height: 1.4em;
+  margin-top: 0.25rem;
+  color: #9B1C1C;
+  font-size: 0.95rem;
+  font-weight: bold;
+}
+
+input[aria-invalid="true"],
+select[aria-invalid="true"] {
+  border: 2px solid #9B1C1C;
+}
+
+.form-success {
+  margin-bottom: 1rem;
+  padding: 1rem;
+  color: #2B2622;
+  background-color: #FBF6EF;
+  border-left: 6px solid #684639;
+  font-weight: bold;
+}
+
+.order-note {
+  display: block;
+  margin-top: 0.25rem;
+  font-style: italic;
+}
+
+.order-note[hidden],
+.form-success[hidden] {
+  display: none;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  padding: 1.5rem 1rem;
+  background-color: #684639;
+  color: #FBF6EF;
+  text-align: center;
+}
+
+footer a {
+  color: #FBF6EF;
+}
+
+footer nav a:hover {
+  background-color: #2B2622;
+}
+
+footer p {
+  margin: 0.5rem 0 0;
+}
+
+/* ---------- Tablets and desktops (768px and wider) ---------- */
+@media (min-width: 768px) {
+  header {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+    text-align: left;
+  }
+
+  header img {
+    width: 120px;
+  }
+
+  h1 {
+    font-size: 2.5rem;
+  }
+
+  main {
+    padding: 2rem;
+  }
+
+  .card-grid {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .order-layout {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .menu-list {
+    flex: 3;
+  }
+
+  .order-summary {
+    flex: 2;
+  }
+}
